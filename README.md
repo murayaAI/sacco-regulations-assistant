@@ -46,8 +46,8 @@ members need quick answers they can check against the original text.
 You need Python 3 and a free [Groq API key](https://console.groq.com/keys).
 
 ```powershell
-git clone https://github.com/murayaai/sacco-regulations-rag.git
-cd sacco-regulations-rag
+git clone https://github.com/murayaai/sacco-regulations-assistant.git
+cd sacco-regulations-assistant
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
