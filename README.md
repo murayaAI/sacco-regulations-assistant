@@ -34,7 +34,7 @@ members need quick answers they can check against the original text.
 
 ## Progress
 
-- [x ] First Groq API call
+- [x] First Groq API call
 - [ ] Load, split and store the documents
 - [ ] Retrieve the five best passages for a question
 - [ ] Generate answers with sources
